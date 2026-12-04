@@ -3,7 +3,7 @@
 > Your automated referee for the **Fix, Merge, Earn** cycle.
 
 <!-- WAVE_STATUS_START -->
-> 🌊 **Wave Active** — Last updated: 2026-12-02
+> 🌊 **Wave Active** — Last updated: 2026-12-04
 <!-- WAVE_STATUS_END -->
 ```
 
